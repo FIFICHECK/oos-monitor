@@ -1,6 +1,6 @@
 {
   "oos_skus": [],
-  "last_checked": "2026-12-02T05:14:27.168080",
+  "last_checked": "2026-12-02T05:51:28.732954",
   "history": [
     {
       "sku": "H6588001_S_Toshiba_FLYA20WHKG",
@@ -107925,7 +107925,7 @@
       "status": "expired",
       "stock_level": 0,
       "price": "168.00",
-      "checked_at": "2026-12-02T05:14:27.117533"
+      "checked_at": "2026-12-02T05:51:28.677566"
     },
     {
       "sku": "S6501001_S_G4713294187789",
@@ -107933,7 +107933,7 @@
       "status": "expired",
       "stock_level": 28,
       "price": "370.00",
-      "checked_at": "2026-12-02T05:14:27.117546"
+      "checked_at": "2026-12-02T05:51:28.677581"
     },
     {
       "sku": "H6588001_S_KDK_P40VH",
@@ -107949,7 +107949,7 @@
       "status": "expired",
       "stock_level": 0,
       "price": "244.00",
-      "checked_at": "2026-12-02T05:14:27.117551"
+      "checked_at": "2026-12-02T05:51:28.677587"
     },
     {
       "sku": "B0961005_S_4894436008671",
@@ -108245,7 +108245,7 @@
       "status": "expired",
       "stock_level": 168,
       "price": "15.50",
-      "checked_at": "2026-12-02T05:14:27.117556"
+      "checked_at": "2026-12-02T05:51:28.677592"
     }
   ],
   "super_low_stock_skus": [],
